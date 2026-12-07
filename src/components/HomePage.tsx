@@ -340,7 +340,7 @@ export function HomePage({ initialReviews = [] }: { initialReviews?: ReviewData[
           <div className="relative">
             <div className="aspect-[4/5] overflow-hidden">
               <img
-                src={optimizedImage(sectionsMedia?.wildlife?.url || images.wildlife.src, 800)}
+                src={optimizedImage(sectionsMedia?.wildlife?.url || "https://res.cloudinary.com/qegkbvkj/image/upload/v1796631748/White-Headed_Raptor_in_Lush_Forest.png", 800)}
                 alt={sectionsMedia?.wildlife?.title || images.wildlife.alt}
                 width={images.wildlife.width}
                 height={images.wildlife.height}
